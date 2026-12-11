@@ -1,5 +1,2 @@
 data/
-output/
-spark-warehouse/
 .ipynb_checkpoints/
-.DS_Store
